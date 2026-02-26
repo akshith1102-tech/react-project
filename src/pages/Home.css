@@ -1,0 +1,104 @@
+.home-container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+.home-container h1 {
+  font-size: 2rem;
+  color: #333;
+  margin-bottom: 1rem;
+}
+
+.home-container p {
+  font-size: 1rem;
+  color: #555;
+  margin-bottom: 1rem;
+  line-height: 1.6;
+}
+
+.user-greeting {
+  color: #0066cc;
+  font-weight: normal;
+  margin-bottom: 1.5rem !important;
+}
+
+.button-group {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-top: 1.5rem;
+}
+
+.btn {
+  padding: 0.6rem 1.2rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 0.95rem;
+  font-weight: normal;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-block;
+  background-color: #fff;
+  color: #333;
+  transition: background-color 0.2s;
+}
+
+.btn:hover {
+  background-color: #e0e0e0;
+}
+
+.btn-primary {
+  background-color: #e8e8e8;
+  border: 1px solid #999;
+}
+
+.btn-primary:hover {
+  background-color: #d0d0d0;
+}
+
+.btn-secondary {
+  background-color: #fff;
+  border: 1px solid #ccc;
+}
+
+.btn-secondary:hover {
+  background-color: #f0f0f0;
+}
+
+.btn-success {
+  background-color: #e8e8e8;
+  border: 1px solid #999;
+}
+
+.btn-success:hover {
+  background-color: #d0d0d0;
+}
+
+.btn-info {
+  background-color: #e8e8e8;
+  border: 1px solid #999;
+}
+
+.btn-info:hover {
+  background-color: #d0d0d0;
+}
+
+@media (max-width: 768px) {
+  .home-container {
+    padding: 1.5rem;
+  }
+
+  .home-container h1 {
+    font-size: 1.5rem;
+  }
+
+  .button-group {
+    flex-direction: column;
+  }
+
+  .btn {
+    width: 100%;
+    text-align: center;
+  }
+}

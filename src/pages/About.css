@@ -1,0 +1,79 @@
+.about-container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+.about-container h1 {
+  font-size: 2rem;
+  color: #333;
+  margin-bottom: 1.5rem;
+}
+
+.about-container h2 {
+  font-size: 1.2rem;
+  color: #333;
+  margin-top: 1.5rem;
+  margin-bottom: 1rem;
+  border-bottom: 2px solid #ccc;
+  padding-bottom: 0.5rem;
+}
+
+.about-container p {
+  font-size: 1rem;
+  color: #555;
+  line-height: 1.6;
+  margin-bottom: 1rem;
+}
+
+.about-container ul {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 1rem;
+}
+
+.about-container li {
+  padding: 0.5rem 0;
+  padding-left: 1.5rem;
+  color: #555;
+  position: relative;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.about-container li:before {
+  content: "-";
+  position: absolute;
+  left: 0;
+  color: #333;
+  font-weight: bold;
+}
+
+.about-container .btn {
+  margin-top: 1.5rem;
+  padding: 0.6rem 1.2rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  background-color: #e8e8e8;
+  text-decoration: none;
+  display: inline-block;
+  cursor: pointer;
+}
+
+.about-container .btn:hover {
+  background-color: #d0d0d0;
+}
+
+@media (max-width: 768px) {
+  .about-container {
+    padding: 1.5rem;
+  }
+
+  .about-container h1 {
+    font-size: 1.5rem;
+  }
+
+  .about-container h2 {
+    font-size: 1rem;
+  }
+}

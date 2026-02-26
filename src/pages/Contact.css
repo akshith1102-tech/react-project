@@ -1,0 +1,92 @@
+.contact-container {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+.contact-container h1 {
+  font-size: 2rem;
+  color: #333;
+  margin-bottom: 1.5rem;
+}
+
+.contact-form {
+  background: #fff;
+  padding: 1.5rem;
+  border: 1px solid #ddd;
+  margin-bottom: 1.5rem;
+}
+
+.form-group {
+  margin-bottom: 1.2rem;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 0.4rem;
+  color: #333;
+  font-weight: normal;
+  font-size: 0.95rem;
+}
+
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  padding: 0.6rem;
+  border: 1px solid #ccc;
+  border-radius: 3px;
+  font-size: 0.95rem;
+  font-family: Arial, sans-serif;
+  box-sizing: border-box;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  outline: 2px solid #0066cc;
+  border-color: #0066cc;
+}
+
+.contact-form button {
+  width: 100%;
+  padding: 0.6rem;
+  background-color: #e8e8e8;
+  border: 1px solid #999;
+  cursor: pointer;
+  font-size: 0.95rem;
+  margin-top: 0.5rem;
+}
+
+.contact-form button:hover {
+  background-color: #d0d0d0;
+}
+
+.contact-container > .btn {
+  display: inline-block;
+  padding: 0.6rem 1.2rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  background-color: #e8e8e8;
+  color: #333;
+  text-decoration: none;
+  text-align: center;
+  cursor: pointer;
+  margin-top: 1rem;
+}
+
+.contact-container > .btn:hover {
+  background-color: #d0d0d0;
+}
+
+@media (max-width: 768px) {
+  .contact-container {
+    padding: 1.5rem;
+  }
+
+  .contact-container h1 {
+    font-size: 1.5rem;
+  }
+
+  .contact-form {
+    padding: 1rem;
+  }
+}
